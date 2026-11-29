@@ -1,0 +1,127 @@
+{
+  "schema": "ta.remote.v2",
+  "version": 1,
+  "publishedAt": "2026-11-29T10:14:42.332Z",
+  "locales": {
+    "fa": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "پیشنهاد متاگلد",
+          "title": "متا منیجمنت؛ ابزار اختصاصی مدیریت ریسک",
+          "body": "تعیین حجم بر اساس درصد ریسک، مدیریت سرمایه بر پایهٔ اکوییتی و گزارش روزانه، مستقیماً در متاتریدر ۵. پیش از هر معامله، ریسک را مدیریت کنید.",
+          "cta": "آشنایی با ابزار",
+          "url": "https://fxmetagold.com/fa/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "نمونه — در انتظار بررسی واحد تطابق برند"
+        }
+      ]
+    },
+    "en": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "From MetaGold",
+          "title": "Meta Management: a dedicated risk-management tool",
+          "body": "Position sizing by risk percentage, equity-based money management and a daily report, right inside MetaTrader 5. Manage your risk before every trade.",
+          "cta": "Explore the tool",
+          "url": "https://fxmetagold.com/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "Sample — awaiting brand compliance review"
+        }
+      ]
+    },
+    "ar": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "من MetaGold",
+          "title": "Meta Management: أداة مخصصة لإدارة المخاطر",
+          "body": "تحديد حجم الصفقة وفق نسبة المخاطرة، وإدارة رأس المال على أساس حقوق الملكية، وتقرير يومي، مباشرةً داخل MetaTrader 5. أدِر مخاطرك قبل كل صفقة.",
+          "cta": "تعرّف على الأداة",
+          "url": "https://fxmetagold.com/ar/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "نموذج — بانتظار مراجعة الامتثال لمعايير العلامة التجارية"
+        }
+      ]
+    },
+    "ka": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "MetaGold-ისგან",
+          "title": "Meta Management: რისკის მართვის სპეციალიზებული ხელსაწყო",
+          "body": "პოზიციის ზომის განსაზღვრა რისკის პროცენტის მიხედვით, ექვითიზე დაფუძნებული კაპიტალის მართვა და ყოველდღიური ანგარიში — პირდაპირ MetaTrader 5-ში. მართეთ რისკი ყოველი გარიგების წინ.",
+          "cta": "ხელსაწყოს გაცნობა",
+          "url": "https://fxmetagold.com/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "ნიმუში — ელოდება ბრენდის შესაბამისობის შემოწმებას"
+        }
+      ]
+    },
+    "tr": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "MetaGold’dan",
+          "title": "Meta Management: risk yönetimine özel bir araç",
+          "body": "Risk yüzdesine göre pozisyon büyüklüğü belirleme, varlık (equity) bazlı sermaye yönetimi ve günlük rapor, doğrudan MetaTrader 5 içinde. Her işlemden önce riskinizi yönetin.",
+          "cta": "Aracı inceleyin",
+          "url": "https://fxmetagold.com/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "Örnek — marka uyum incelemesi bekleniyor"
+        }
+      ]
+    },
+    "de": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "Von MetaGold",
+          "title": "Meta Management: ein spezielles Tool für das Risikomanagement",
+          "body": "Positionsgröße nach Risikoprozentsatz, Money-Management auf Basis der Equity und ein täglicher Bericht – direkt in MetaTrader 5. Steuern Sie Ihr Risiko vor jedem Trade.",
+          "cta": "Tool kennenlernen",
+          "url": "https://fxmetagold.com/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "Beispiel – Prüfung durch Brand Compliance ausstehend"
+        }
+      ]
+    },
+    "hi": {
+      "promos": [
+        {
+          "id": "meta-management-intro",
+          "label": "MetaGold की ओर से",
+          "title": "Meta Management: रिस्क मैनेजमेंट के लिए समर्पित टूल",
+          "body": "रिस्क प्रतिशत के आधार पर पोजीशन साइज तय करना, इक्विटी पर आधारित मनी मैनेजमेंट और दैनिक रिपोर्ट, सीधे MetaTrader 5 के अंदर। हर ट्रेड से पहले अपना रिस्क मैनेज करें।",
+          "cta": "टूल के बारे में जानें",
+          "url": "https://fxmetagold.com/hi/expert/money-management",
+          "startsAt": "2026-09-01T00:00:00Z",
+          "endsAt": "2026-12-31T23:59:59Z",
+          "priority": 1,
+          "approved": true,
+          "approvalNote": "नमूना — ब्रांड कंप्लायंस समीक्षा की प्रतीक्षा में"
+        }
+      ]
+    }
+  },
+  "signature": "hQ2sjx229h8_RPT6a6Lnca0tdYpy6UsqG_4Lq_1p3_s0ydQ-HahxWtrmAXLAuoVZoyQvlPo4bzyR62YAvgyqVA"
+}
