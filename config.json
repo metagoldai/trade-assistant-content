@@ -1,127 +1,1293 @@
 {
   "schema": "ta.remote.v2",
-  "version": 1,
-  "publishedAt": "2026-11-29T10:14:42.332Z",
+  "version": 2,
+  "publishedAt": "2026-11-29T11:40:45.414Z",
+  "utm": {
+    "medium": "extension",
+    "source": "trade_assistant"
+  },
+  "layout": {
+    "order": [
+      "watchlist",
+      "calendar",
+      "calculator",
+      "sessions",
+      "strength",
+      "risklock",
+      "checklist",
+      "journal",
+      "rule",
+      "lesson",
+      "shortcuts",
+      "topsites",
+      "promo"
+    ]
+  },
+  "symbols": [
+    {
+      "symbol": "XAUUSD",
+      "group": "metals",
+      "base": "XAU",
+      "quote": "USD",
+      "digits": 2,
+      "contractSize": 100,
+      "pipSize": 0.1,
+      "maxLeverage": 400,
+      "typicalSpread": 20,
+      "live": {
+        "spot": "XAU",
+        "yahoo": "GC=F"
+      }
+    },
+    {
+      "symbol": "XAGUSD",
+      "group": "metals",
+      "base": "XAG",
+      "quote": "USD",
+      "digits": 3,
+      "contractSize": 5000,
+      "pipSize": 0.01,
+      "maxLeverage": 400,
+      "typicalSpread": 75,
+      "live": {
+        "spot": "XAG",
+        "yahoo": "SI=F"
+      }
+    }
+  ],
   "locales": {
     "fa": {
+      "tools": {
+        "metaManagement": {
+          "desc": "اجرای خودکار مدیریت ریسک در متاتریدر ۵",
+          "title": "متا منیجمنت",
+          "url": "https://fxmetagold.com/fa/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "پیشنهاد متاگلد",
-          "title": "متا منیجمنت؛ ابزار اختصاصی مدیریت ریسک",
+          "approvalNote": "نمونه — در انتظار بررسی واحد تطابق برند",
+          "approved": true,
           "body": "تعیین حجم بر اساس درصد ریسک، مدیریت سرمایه بر پایهٔ اکوییتی و گزارش روزانه، مستقیماً در متاتریدر ۵. پیش از هر معامله، ریسک را مدیریت کنید.",
           "cta": "آشنایی با ابزار",
-          "url": "https://fxmetagold.com/fa/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "پیشنهاد متاگلد",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "نمونه — در انتظار بررسی واحد تطابق برند"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "متا منیجمنت؛ ابزار اختصاصی مدیریت ریسک تست علیخانی",
+          "url": "https://fxmetagold.com/fa/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "پیش از هر معامله مشخص کنید چند درصد از موجودی را به خطر می‌اندازید و این عدد را ثابت نگه دارید. بسیاری از معامله‌گران ۱ تا ۲ درصد را سقف می‌گذارند. حجم معامله از همین عدد و فاصلهٔ حد ضرر به دست می‌آید، نه از حدس.",
+          "title": "ریسک ثابت در هر معامله"
+        },
+        {
+          "body": "حد ضرر جایی است که تحلیل شما دیگر معتبر نیست. آن را پیش از ورود تعیین کنید، نه وقتی معامله در ضرر است. جابه‌جا کردن حد ضرر به سمت ضرر بیشتر، یک زیان کوچک را به زیان بزرگ تبدیل می‌کند.",
+          "title": "حد ضرر، پیش از ورود"
+        },
+        {
+          "body": "اگر برای به دست آوردن ۲ واحد، ۱ واحد را به خطر بیندازید، نسبت ۱ به ۲ است. با این نسبت حتی اگر کمتر از نیمی از معامله‌ها درست باشد، حساب می‌تواند پایدار بماند. نسبت را پیش از ورود حساب کنید.",
+          "title": "نسبت ریسک به ریوارد"
+        },
+        {
+          "body": "اسپرد فاصلهٔ قیمت خرید و فروش است و هر معامله با همین مقدار ضرر آغاز می‌شود. هنگام انتشار خبر و در ساعت‌های کم‌معامله اسپرد بازتر می‌شود. در معاملات کوتاه‌مدت، اسپرد بخش بزرگی از نتیجه را می‌برد.",
+          "title": "اسپرد هزینهٔ معامله است"
+        },
+        {
+          "body": "اهرم قدرت خرید را چند برابر می‌کند، اما سود و زیان را هم به همان نسبت بزرگ می‌کند. اهرم بالا به معنای ریسک بالا نیست اگر حجم معامله کوچک بماند؛ خطر از حجم بزرگ می‌آید، نه از عدد اهرم.",
+          "title": "اهرم، شمشیر دولبه"
+        },
+        {
+          "body": "در دقیقه‌های پیرامون خبرهای پراهمیت، قیمت می‌تواند جهش کند و از حد ضرر عبور کند. تقویم اقتصادی را هر صبح مرور کنید و تصمیم بگیرید: پیش از خبر حجم را کم می‌کنید، یا تا آرام شدن بازار صبر می‌کنید.",
+          "title": "خبر و نوسان"
+        },
+        {
+          "body": "بیشترین حجم معامله در همپوشانی لندن و نیویورک شکل می‌گیرد؛ حرکت‌ها قوی‌تر و اسپرد معمولاً کمتر است. در ساعت‌های آرام آسیا، بازار اغلب در محدودهٔ باریک می‌ماند. روش خود را با ساعت معامله هماهنگ کنید.",
+          "title": "همپوشانی سشن‌ها"
+        },
+        {
+          "body": "بدون ثبت معامله‌ها، اشتباه‌ها تکرار می‌شود. دلیل ورود، حجم، نتیجه و حال ذهنی خود را بنویسید. مرور هفتگی نشان می‌دهد زیان‌ها از تحلیل می‌آید یا از خروج از برنامه.",
+          "title": "ژورنال معاملاتی"
+        },
+        {
+          "body": "یورو/دلار و پوند/دلار اغلب هم‌جهت حرکت می‌کنند. دو معاملهٔ هم‌جهت روی جفت‌ارزهای همبسته، در عمل یک معامله با ریسک دو برابر است. ریسک مجموع معامله‌های باز را بسنجید، نه هر معامله را جداگانه.",
+          "title": "همبستگی جفت‌ارزها"
+        },
+        {
+          "body": "پیپ واحد حرکت قیمت است؛ در بیشتر جفت‌ارزها رقم چهارم اعشار و در جفت‌های ین رقم دوم. ارزش هر پیپ به حجم معامله بستگی دارد: در یک لات استاندارد یورو/دلار، هر پیپ ۱۰ دلار است.",
+          "title": "پیپ و ارزش پیپ"
+        },
+        {
+          "body": "مارجین وثیقه‌ای است که برای باز نگه داشتن معامله مسدود می‌شود. اگر زیان شناور، موجودی آزاد را از حد مجاز پایین‌تر ببرد، معامله‌ها خودکار بسته می‌شوند. همیشه مارجین آزاد کافی نگه دارید.",
+          "title": "مارجین و سطح توقف"
+        },
+        {
+          "body": "پس از یک ضرر، میل به جبران فوری قوی است و معمولاً به حجم بزرگ‌تر و ورود بدون برنامه می‌انجامد. سقف ضرر روزانه بگذارید و با رسیدن به آن، صفحهٔ معامله را ببندید. بازار فردا هم باز است.",
+          "title": "معاملهٔ انتقامی"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "۱ درصد از ۱٬۰۰۰ دلار برابر ۱۰ دلار است. حجم معامله از همین مبلغ و فاصلهٔ حد ضرر به دست می‌آید.",
+          "options": [
+            "۱ دلار",
+            "۱۰ دلار",
+            "۱۰۰ دلار"
+          ],
+          "q": "در حسابی با موجودی ۱٬۰۰۰ دلار، ۱ درصد ریسک می‌کنید. حداکثر ضرری که در این معامله می‌پذیرید چقدر است؟"
+        },
+        {
+          "answer": 0,
+          "explain": "در نسبت ۱ به ۲، فاصلهٔ حد سود از قیمت ورود دو برابر فاصلهٔ حد ضرر است. پیش از هزینه‌ها، حدود یک معاملهٔ سودده از هر سه معامله برای سربه‌سر شدن کافی است.",
+          "options": [
+            "سود احتمالی دو برابر مبلغ در معرض ریسک است",
+            "ضرر احتمالی دو برابر سود است",
+            "از هر سه معامله دو معامله سودده است"
+          ],
+          "q": "نسبت ریسک به ریوارد ۱ به ۲ یعنی چه؟"
+        },
+        {
+          "answer": 2,
+          "explain": "اسپرد هزینه‌ای است که در هر معامله پرداخت می‌شود و معمولاً هنگام خبرهای مهم و در زمان تغییر روز معاملاتی بیشتر می‌شود.",
+          "options": [
+            "فاصلهٔ سقف و کف قیمت در روز",
+            "بهرهٔ نگهداری معامله در شب",
+            "اختلاف قیمت خرید و قیمت فروش"
+          ],
+          "q": "اسپرد چیست؟"
+        },
+        {
+          "answer": 0,
+          "explain": "در بیشتر جفت‌ارزها پیپ رقم چهارم اعشار است؛ در جفت‌ارزهای ین ژاپن رقم دوم اعشار.",
+          "options": [
+            "۰٫۰۰۰۱",
+            "۰٫۰۱",
+            "۱٫۰۰"
+          ],
+          "q": "در نماد EURUSD، یک پیپ معمولاً کدام تغییر قیمت است؟"
+        },
+        {
+          "answer": 1,
+          "explain": "اهرم، مارجین لازم برای باز کردن معامله را کم می‌کند. سود و زیان هر پیپ به حجم معامله بستگی دارد، نه به اهرم.",
+          "options": [
+            "ارزش هر پیپ",
+            "مارجین مورد نیاز",
+            "اسپرد"
+          ],
+          "q": "با حجم معاملهٔ یکسان، اهرم بالاتر چه چیزی را تغییر می‌دهد؟"
+        },
+        {
+          "answer": 2,
+          "explain": "بیشترین حجم معاملات جفت‌ارزهای اصلی در ساعت‌هایی انجام می‌شود که لندن و نیویورک هر دو باز هستند؛ اسپرد در این ساعت‌ها معمولاً کمتر است.",
+          "options": [
+            "ساعت‌های پایانی جمعه",
+            "وقتی فقط سشن سیدنی باز است",
+            "هم‌پوشانی سشن لندن و نیویورک"
+          ],
+          "q": "نقدشوندگی جفت‌ارزهای اصلی معمولاً چه زمانی بیشترین است؟"
+        },
+        {
+          "answer": 0,
+          "explain": "حجم معامله بر اساس حد ضرر اولیه محاسبه شده است. دور کردن حد ضرر، زیان را از مبلغی که برای ریسک تعیین کرده بودید بیشتر می‌کند.",
+          "options": [
+            "ضرر احتمالی از مقدار برنامه‌ریزی‌شده بیشتر می‌شود",
+            "ریسک کمتر می‌شود",
+            "تغییری نمی‌کند"
+          ],
+          "q": "قیمت به حد ضرر شما نزدیک می‌شود و حد ضرر را دورتر می‌برید. چه اتفاقی برای معامله می‌افتد؟"
+        },
+        {
+          "answer": 1,
+          "explain": "سوآپ در زمان تغییر روز معاملاتی کسر یا واریز می‌شود. در یکی از روزهای هفته، معمولاً سه روز محاسبه می‌شود تا تعطیلات آخر هفته را پوشش دهد.",
+          "options": [
+            "کارمزد باز کردن معامله",
+            "هزینه یا سود نگهداری معامله در شب",
+            "شکاف قیمت پس از تعطیلات آخر هفته"
+          ],
+          "q": "سوآپ چیست؟"
+        },
+        {
+          "answer": 2,
+          "explain": "افزایش حجم برای جبران ضرر (معاملهٔ انتقامی) از رایج‌ترین دلایل افت شدید حساب است. سقف ضرر روزانه این تصمیم را از پیش می‌گیرد.",
+          "options": [
+            "دو برابر کردن حجم برای جبران ضرر",
+            "رفتن فوری به سراغ نمادی دیگر",
+            "توقف معامله در آن روز و مرور معامله‌ها"
+          ],
+          "q": "پس از سه معاملهٔ زیان‌ده پیاپی، کدام اقدام با برنامهٔ منضبط سازگار است؟"
+        },
+        {
+          "answer": 1,
+          "explain": "نقدشوندگی کم می‌شود، اسپرد افزایش می‌یابد و احتمال لغزش قیمت بیشتر است. بسیاری از معامله‌گران تا گذشتن خبر صبر می‌کنند.",
+          "options": [
+            "بازار بسته می‌شود",
+            "اسپرد بیشتر می‌شود و قیمت ممکن است جهش کند",
+            "اهرم بیشتر می‌شود"
+          ],
+          "q": "در دقیقه‌های پیش و پس از انتشار یک خبر اقتصادی پراهمیت معمولاً چه اتفاقی می‌افتد؟"
         }
       ]
     },
     "en": {
+      "tools": {
+        "metaManagement": {
+          "desc": "Automated risk management in MetaTrader 5",
+          "title": "Meta Management",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "From MetaGold",
-          "title": "Meta Management: a dedicated risk-management tool",
+          "approvalNote": "Sample — awaiting brand compliance review",
+          "approved": true,
           "body": "Position sizing by risk percentage, equity-based money management and a daily report, right inside MetaTrader 5. Manage your risk before every trade.",
           "cta": "Explore the tool",
-          "url": "https://fxmetagold.com/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "From MetaGold",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "Sample — awaiting brand compliance review"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "Meta Management: a dedicated risk-management tool",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "Before each trade, decide what share of your balance you put at risk and keep that number constant. Many traders cap it at 1 to 2 percent. Position size follows from this number and the stop distance, not from a guess.",
+          "title": "Fixed risk per trade"
+        },
+        {
+          "body": "The stop loss is where your analysis is no longer valid. Set it before you enter, not while the trade is losing. Moving a stop further into loss turns a small loss into a large one.",
+          "title": "Stop loss before entry"
+        },
+        {
+          "body": "Risking 1 unit to gain 2 is a 1-to-2 ratio. With it, an account can stay stable even when fewer than half of the trades work out. Calculate the ratio before you enter.",
+          "title": "Risk-to-reward ratio"
+        },
+        {
+          "body": "The spread is the gap between the buy and sell price, and every trade starts with that loss. It widens around news releases and in quiet hours. In short-term trading the spread takes a large part of the result.",
+          "title": "The spread is a cost"
+        },
+        {
+          "body": "Leverage multiplies buying power, and it multiplies gains and losses equally. High leverage is not high risk if the position stays small; the danger comes from a large position, not from the leverage figure.",
+          "title": "Leverage cuts both ways"
+        },
+        {
+          "body": "In the minutes around high-impact releases, price can jump and gap through a stop loss. Review the economic calendar every morning and decide: reduce size before the release, or wait until the market settles.",
+          "title": "News and volatility"
+        },
+        {
+          "body": "Most trading volume forms in the London–New York overlap; moves are stronger and spreads usually tighter. In the quiet Asian hours the market often stays in a narrow range. Match your method to the hours you trade.",
+          "title": "Session overlap"
+        },
+        {
+          "body": "Without a record, mistakes repeat. Write down the reason for entry, the size, the result and your state of mind. A weekly review shows whether losses come from analysis or from leaving the plan.",
+          "title": "The trading journal"
+        },
+        {
+          "body": "EUR/USD and GBP/USD often move together. Two trades in the same direction on correlated pairs are in practice one trade with double the risk. Measure the risk of all open trades together, not one by one.",
+          "title": "Correlated pairs"
+        },
+        {
+          "body": "A pip is the unit of price movement: the fourth decimal in most pairs and the second in yen pairs. The value of a pip depends on position size: on one standard lot of EUR/USD, each pip is 10 dollars.",
+          "title": "Pips and pip value"
+        },
+        {
+          "body": "Margin is the collateral held to keep a trade open. If the floating loss pushes free equity below the permitted level, trades are closed automatically. Always keep enough free margin.",
+          "title": "Margin and stop-out"
+        },
+        {
+          "body": "After a loss, the urge to win it back at once is strong, and it usually leads to a larger position and an unplanned entry. Set a daily loss limit and close the platform when you reach it. The market is open tomorrow too.",
+          "title": "Revenge trading"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "1% of $1,000 is $10. The position size is then worked out from this amount and the distance to the stop loss.",
+          "options": [
+            "$1",
+            "$10",
+            "$100"
+          ],
+          "q": "You risk 1% of a $1,000 account on a trade. What is the most you accept to lose on it?"
+        },
+        {
+          "answer": 0,
+          "explain": "At 1 to 2, the target is twice as far from the entry as the stop. Before costs, roughly one winning trade in three is enough to break even.",
+          "options": [
+            "The possible profit is twice the amount at risk",
+            "The possible loss is twice the profit",
+            "Two of every three trades win"
+          ],
+          "q": "What does a risk/reward ratio of 1 to 2 mean?"
+        },
+        {
+          "answer": 2,
+          "explain": "The spread is a cost paid on every trade. It usually widens around major news and at the daily rollover.",
+          "options": [
+            "The day's range between high and low",
+            "The interest for holding a position overnight",
+            "The difference between the bid and the ask price"
+          ],
+          "q": "What is the spread?"
+        },
+        {
+          "answer": 0,
+          "explain": "In most currency pairs a pip is the fourth decimal place; in pairs with the Japanese yen it is the second.",
+          "options": [
+            "0.0001",
+            "0.01",
+            "1.00"
+          ],
+          "q": "In EURUSD, one pip is usually which price change?"
+        },
+        {
+          "answer": 1,
+          "explain": "Leverage lowers the margin needed to open the position. Profit and loss per pip depend on the position size, not on the leverage.",
+          "options": [
+            "The value of each pip",
+            "The margin required",
+            "The spread"
+          ],
+          "q": "With the same position size, what does higher leverage change?"
+        },
+        {
+          "answer": 2,
+          "explain": "Most of the volume in the major pairs is traded while London and New York are both open; spreads are usually tighter in those hours.",
+          "options": [
+            "In the last hours of Friday",
+            "When only the Sydney session is open",
+            "During the London–New York overlap"
+          ],
+          "q": "When is liquidity in the major currency pairs usually highest?"
+        },
+        {
+          "answer": 0,
+          "explain": "The position was sized for the original stop. Moving it away makes the loss larger than the amount you decided to risk.",
+          "options": [
+            "The possible loss grows beyond what was planned",
+            "The risk gets smaller",
+            "Nothing changes"
+          ],
+          "q": "Price is approaching your stop loss and you move the stop further away. What happens to the trade?"
+        },
+        {
+          "answer": 1,
+          "explain": "A swap is charged or paid at the daily rollover. On one day of the week, three days are usually counted to cover the weekend.",
+          "options": [
+            "A commission for opening a trade",
+            "The cost or credit for holding a position overnight",
+            "The price gap after the weekend"
+          ],
+          "q": "What is a swap?"
+        },
+        {
+          "answer": 2,
+          "explain": "Raising the size to recover losses (revenge trading) is one of the most common causes of deep drawdowns. A daily loss cap makes this decision in advance.",
+          "options": [
+            "Doubling the size to win the losses back",
+            "Switching to another symbol straight away",
+            "Stopping for the day and reviewing the trades"
+          ],
+          "q": "After three losing trades in a row, which step fits a disciplined plan?"
+        },
+        {
+          "answer": 1,
+          "explain": "Liquidity thins out, spreads widen and slippage becomes more likely. Many traders wait until the release has passed.",
+          "options": [
+            "The market closes",
+            "Spreads widen and the price can jump",
+            "Leverage goes up"
+          ],
+          "q": "What usually happens in the minutes around a high-impact economic release?"
         }
       ]
     },
     "ar": {
+      "tools": {
+        "metaManagement": {
+          "desc": "إدارة آلية للمخاطر في MetaTrader 5",
+          "title": "Meta Management",
+          "url": "https://fxmetagold.com/ar/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "من MetaGold",
-          "title": "Meta Management: أداة مخصصة لإدارة المخاطر",
+          "approvalNote": "نموذج — بانتظار مراجعة الامتثال لمعايير العلامة التجارية",
+          "approved": true,
           "body": "تحديد حجم الصفقة وفق نسبة المخاطرة، وإدارة رأس المال على أساس حقوق الملكية، وتقرير يومي، مباشرةً داخل MetaTrader 5. أدِر مخاطرك قبل كل صفقة.",
           "cta": "تعرّف على الأداة",
-          "url": "https://fxmetagold.com/ar/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "من MetaGold",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "نموذج — بانتظار مراجعة الامتثال لمعايير العلامة التجارية"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "Meta Management: أداة مخصصة لإدارة المخاطر",
+          "url": "https://fxmetagold.com/ar/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "قبل كل صفقة، حدّد النسبة التي تخاطر بها من رصيدك وأبقِ هذا الرقم ثابتًا. يحدّده كثير من المتداولين بين 1 و2 بالمئة. وحجم الصفقة ينتج عن هذا الرقم وعن مسافة وقف الخسارة، لا عن التخمين.",
+          "title": "مخاطرة ثابتة لكل صفقة"
+        },
+        {
+          "body": "وقف الخسارة هو المستوى الذي يفقد عنده تحليلك صلاحيته. حدّده قبل الدخول، لا أثناء خسارة الصفقة. وإبعاد وقف الخسارة في اتجاه الخسارة يحوّل الخسارة الصغيرة إلى خسارة كبيرة.",
+          "title": "وقف الخسارة قبل الدخول"
+        },
+        {
+          "body": "المخاطرة بوحدة واحدة مقابل ربح وحدتين تعني نسبة 1 إلى 2. وبهذه النسبة يمكن أن يبقى الحساب مستقرًا حتى لو نجح أقل من نصف الصفقات. احسب النسبة قبل الدخول.",
+          "title": "نسبة المخاطرة إلى العائد"
+        },
+        {
+          "body": "السبريد هو الفارق بين سعر الشراء وسعر البيع، وكل صفقة تبدأ بهذه الخسارة. ويتّسع عند صدور الأخبار وفي الساعات الهادئة. وفي التداول قصير الأجل يقتطع السبريد جزءًا كبيرًا من النتيجة.",
+          "title": "السبريد تكلفة"
+        },
+        {
+          "body": "الرافعة المالية تضاعف القوة الشرائية، وتضاعف الأرباح والخسائر بالقدر نفسه. والرافعة المرتفعة لا تعني مخاطرة مرتفعة ما دام حجم الصفقة صغيرًا؛ فالخطر يأتي من الصفقة الكبيرة، لا من رقم الرافعة.",
+          "title": "الرافعة المالية سلاح ذو حدّين"
+        },
+        {
+          "body": "في الدقائق المحيطة بصدور الأخبار عالية التأثير، قد يقفز السعر ويتجاوز وقف الخسارة بفجوة. راجع المفكرة الاقتصادية كل صباح وقرّر: تخفيض الحجم قبل صدور الخبر، أو الانتظار حتى يهدأ السوق.",
+          "title": "الأخبار والتقلبات"
+        },
+        {
+          "body": "يتكوّن معظم حجم التداول في فترة تداخل لندن ونيويورك؛ فتكون الحركة أقوى والسبريد أضيق في العادة. وفي الساعات الآسيوية الهادئة يبقى السوق غالبًا في نطاق ضيق. اختر أسلوبًا يلائم الساعات التي تتداول فيها.",
+          "title": "تداخل الجلسات"
+        },
+        {
+          "body": "من دون تدوين، تتكرر الأخطاء. دوّن سبب الدخول والحجم والنتيجة وحالتك الذهنية. والمراجعة الأسبوعية تبيّن ما إذا كانت الخسائر ناتجة عن التحليل أم عن الخروج عن الخطة.",
+          "title": "سجل التداول"
+        },
+        {
+          "body": "غالبًا ما يتحرك EUR/USD وGBP/USD معًا. وصفقتان في الاتجاه نفسه على زوجين مترابطين هما عمليًا صفقة واحدة بمخاطرة مضاعفة. قِس مخاطرة جميع الصفقات المفتوحة مجتمعة، لا كل صفقة على حدة.",
+          "title": "الأزواج المترابطة"
+        },
+        {
+          "body": "النقطة هي وحدة حركة السعر: الخانة العشرية الرابعة في معظم الأزواج والثانية في أزواج الين. وقيمة النقطة تتوقف على حجم الصفقة: في لوت قياسي واحد على EUR/USD تساوي كل نقطة 10 دولارات.",
+          "title": "النقطة وقيمة النقطة"
+        },
+        {
+          "body": "الهامش هو الضمان المحجوز لإبقاء الصفقة مفتوحة. وإذا دفعت الخسارة العائمة الهامش الحر إلى ما دون المستوى المسموح به، تُغلق الصفقات تلقائيًا. احتفظ دائمًا بهامش حر كافٍ.",
+          "title": "الهامش والإغلاق الإجباري"
+        },
+        {
+          "body": "بعد الخسارة تشتد الرغبة في تعويضها فورًا، وهذا يقود عادةً إلى صفقة أكبر ودخول غير مخطط له. حدّد سقفًا للخسارة اليومية وأغلق المنصة عند بلوغه. فالسوق مفتوح غدًا أيضًا.",
+          "title": "التداول الانتقامي"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "1% من 1000 دولار تساوي 10 دولارات. ثم يُحسب حجم الصفقة من هذا المبلغ ومن مسافة وقف الخسارة.",
+          "options": [
+            "1 دولار",
+            "10 دولارات",
+            "100 دولار"
+          ],
+          "q": "تخاطر بنسبة 1% من حساب رصيده 1000 دولار في صفقة واحدة. ما أقصى مبلغ تقبل خسارته فيها؟"
+        },
+        {
+          "answer": 0,
+          "explain": "عند نسبة 1 إلى 2 تكون مسافة جني الأرباح عن سعر الدخول ضعف مسافة وقف الخسارة. وقبل احتساب التكاليف، تكفي صفقة رابحة واحدة تقريبًا من كل ثلاث لبلوغ نقطة التعادل.",
+          "options": [
+            "الربح المحتمل ضعف مبلغ المخاطرة",
+            "الخسارة المحتملة ضعف الربح",
+            "تنجح صفقتان من كل ثلاث صفقات"
+          ],
+          "q": "ماذا تعني نسبة مخاطرة إلى عائد قدرها 1 إلى 2؟"
+        },
+        {
+          "answer": 2,
+          "explain": "السبريد تكلفة تُدفع في كل صفقة. ويتّسع عادةً عند صدور الأخبار المهمة وعند التبييت اليومي.",
+          "options": [
+            "نطاق اليوم بين الأعلى والأدنى",
+            "فائدة إبقاء الصفقة مفتوحة لليلة",
+            "الفارق بين سعر العرض وسعر الطلب"
+          ],
+          "q": "ما هو السبريد؟"
+        },
+        {
+          "answer": 0,
+          "explain": "النقطة في معظم أزواج العملات هي الخانة العشرية الرابعة، وفي أزواج الين الياباني هي الخانة الثانية.",
+          "options": [
+            "0.0001",
+            "0.01",
+            "1.00"
+          ],
+          "q": "في EURUSD، النقطة الواحدة تساوي عادةً أي تغيّر في السعر؟"
+        },
+        {
+          "answer": 1,
+          "explain": "الرافعة المالية تخفّض الهامش اللازم لفتح الصفقة. أما الربح والخسارة لكل نقطة فيتوقفان على حجم الصفقة، لا على الرافعة المالية.",
+          "options": [
+            "قيمة كل نقطة",
+            "الهامش المطلوب",
+            "السبريد"
+          ],
+          "q": "مع ثبات حجم الصفقة، ما الذي تغيّره الرافعة المالية الأعلى؟"
+        },
+        {
+          "answer": 2,
+          "explain": "يجري تداول معظم الحجم في الأزواج الرئيسية حين تكون لندن ونيويورك مفتوحتين معًا؛ ويكون السبريد أضيق في العادة خلال تلك الساعات.",
+          "options": [
+            "في الساعات الأخيرة من يوم الجمعة",
+            "عندما تكون جلسة سيدني وحدها مفتوحة",
+            "خلال تداخل لندن ونيويورك"
+          ],
+          "q": "متى تكون السيولة في أزواج العملات الرئيسية أعلى عادةً؟"
+        },
+        {
+          "answer": 0,
+          "explain": "حُسب حجم الصفقة على أساس وقف الخسارة الأصلي. وإبعاده يجعل الخسارة أكبر من المبلغ الذي قررت المخاطرة به.",
+          "options": [
+            "تزداد الخسارة المحتملة على ما كان مخططًا له",
+            "تصغر المخاطرة",
+            "لا يتغيّر شيء"
+          ],
+          "q": "السعر يقترب من وقف الخسارة فتُبعد الوقف أكثر. ماذا يحدث للصفقة؟"
+        },
+        {
+          "answer": 1,
+          "explain": "يُخصم السواب أو يُضاف عند التبييت اليومي. وفي يوم واحد من الأسبوع تُحتسب عادةً ثلاثة أيام لتغطية عطلة نهاية الأسبوع.",
+          "options": [
+            "عمولة على فتح الصفقة",
+            "تكلفة أو عائد إبقاء الصفقة مفتوحة لليلة",
+            "فجوة السعر بعد عطلة نهاية الأسبوع"
+          ],
+          "q": "ما هو السواب؟"
+        },
+        {
+          "answer": 2,
+          "explain": "رفع الحجم لتعويض الخسائر (التداول الانتقامي) من أكثر أسباب التراجعات العميقة في الحساب شيوعًا. وسقف الخسارة اليومية يحسم هذا القرار مسبقًا.",
+          "options": [
+            "مضاعفة الحجم لتعويض الخسائر",
+            "الانتقال فورًا إلى رمز آخر",
+            "التوقف لهذا اليوم ومراجعة الصفقات"
+          ],
+          "q": "بعد ثلاث صفقات خاسرة متتالية، أي خطوة تنسجم مع خطة منضبطة؟"
+        },
+        {
+          "answer": 1,
+          "explain": "تقلّ السيولة ويتّسع السبريد ويزداد احتمال الانزلاق السعري. وينتظر كثير من المتداولين إلى ما بعد صدور الخبر.",
+          "options": [
+            "يُغلق السوق",
+            "يتّسع السبريد وقد يقفز السعر",
+            "ترتفع الرافعة المالية"
+          ],
+          "q": "ماذا يحدث عادةً في الدقائق المحيطة بصدور خبر اقتصادي عالي التأثير؟"
         }
       ]
     },
     "ka": {
+      "tools": {
+        "metaManagement": {
+          "desc": "რისკის ავტომატური მართვა MetaTrader 5-ში",
+          "title": "Meta Management",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "MetaGold-ისგან",
-          "title": "Meta Management: რისკის მართვის სპეციალიზებული ხელსაწყო",
+          "approvalNote": "ნიმუში — ელოდება ბრენდის შესაბამისობის შემოწმებას",
+          "approved": true,
           "body": "პოზიციის ზომის განსაზღვრა რისკის პროცენტის მიხედვით, ექვითიზე დაფუძნებული კაპიტალის მართვა და ყოველდღიური ანგარიში — პირდაპირ MetaTrader 5-ში. მართეთ რისკი ყოველი გარიგების წინ.",
           "cta": "ხელსაწყოს გაცნობა",
-          "url": "https://fxmetagold.com/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "MetaGold-ისგან",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "ნიმუში — ელოდება ბრენდის შესაბამისობის შემოწმებას"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "Meta Management: რისკის მართვის სპეციალიზებული ხელსაწყო",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "ყოველი გარიგების წინ განსაზღვრეთ, ბალანსის რა ნაწილს აყენებთ რისკის ქვეშ, და ეს მაჩვენებელი უცვლელი შეინარჩუნეთ. ბევრი ტრეიდერი მას 1–2 პროცენტით ზღუდავს. პოზიციის ზომა ამ მაჩვენებლისა და სტოპ-ლოსის მანძილის მიხედვით გამოითვლება და არა ვარაუდით.",
+          "title": "ფიქსირებული რისკი ერთ გარიგებაზე"
+        },
+        {
+          "body": "სტოპ-ლოსი ის დონეა, სადაც თქვენი ანალიზი ძალას კარგავს. დააყენეთ ის შესვლამდე და არა მაშინ, როცა გარიგება ზარალშია. სტოპ-ლოსის გადაწევა ზარალის მიმართულებით მცირე ზარალს დიდ ზარალად აქცევს.",
+          "title": "სტოპ-ლოსი შესვლამდე"
+        },
+        {
+          "body": "თუ 1 ერთეულს რისკავთ 2 ერთეულის მისაღებად, თანაფარდობა 1:2-ია. ასეთი თანაფარდობით ანგარიში შეიძლება სტაბილური დარჩეს მაშინაც, როცა გარიგებების ნახევარზე ნაკლებია წარმატებული. თანაფარდობა შესვლამდე გამოთვალეთ.",
+          "title": "რისკისა და მოგების თანაფარდობა"
+        },
+        {
+          "body": "სპრედი ყიდვისა და გაყიდვის ფასებს შორის სხვაობაა და ყოველი გარიგება ამ ზარალით იწყება. ის ფართოვდება სიახლეების გამოქვეყნებისას და ნაკლებად აქტიურ საათებში. მოკლევადიან ვაჭრობაში სპრედი შედეგის მნიშვნელოვან ნაწილს ართმევს.",
+          "title": "სპრედი ხარჯია"
+        },
+        {
+          "body": "ლევერიჯი ზრდის მსყიდველობით შესაძლებლობას და თანაბრად ზრდის როგორც მოგებას, ისე ზარალს. მაღალი ლევერიჯი მაღალ რისკს არ ნიშნავს, თუ პოზიცია მცირე რჩება; საფრთხეს დიდი პოზიცია ქმნის და არა ლევერიჯის მაჩვენებელი.",
+          "title": "ლევერიჯი ორივე მიმართულებით მოქმედებს"
+        },
+        {
+          "body": "მაღალი გავლენის მოვლენების გამოქვეყნების წუთებში ფასმა შეიძლება მკვეთრად ისკუპოს და გეპით გადაახტეს სტოპ-ლოსს. ყოველ დილით გადახედეთ ეკონომიკურ კალენდარს და გადაწყვიტეთ: გამოქვეყნებამდე შეამცირებთ პოზიციის ზომას თუ დაელოდებით ბაზრის დაწყნარებას.",
+          "title": "სიახლეები და ვოლატილობა"
+        },
+        {
+          "body": "სავაჭრო მოცულობის დიდი ნაწილი ლონდონისა და ნიუ-იორკის სესიების გადაფარვისას ყალიბდება; მოძრაობები უფრო ძლიერია, სპრედი კი, როგორც წესი, ვიწრო. აზიის მშვიდ საათებში ბაზარი ხშირად ვიწრო დიაპაზონში რჩება. თქვენი მეთოდი მოარგეთ იმ საათებს, როცა ვაჭრობთ.",
+          "title": "სესიების გადაფარვა"
+        },
+        {
+          "body": "ჩანაწერების გარეშე შეცდომები მეორდება. ჩაიწერეთ შესვლის მიზეზი, პოზიციის ზომა, შედეგი და თქვენი ემოციური მდგომარეობა. ყოველკვირეული მიმოხილვა აჩვენებს, ზარალს ანალიზი იწვევს თუ გეგმიდან გადახვევა.",
+          "title": "სავაჭრო ჟურნალი"
+        },
+        {
+          "body": "EUR/USD და GBP/USD ხშირად ერთად მოძრაობს. ერთი მიმართულების ორი გარიგება კორელირებულ წყვილებზე პრაქტიკულად ერთი გარიგებაა ორმაგი რისკით. ყველა ღია გარიგების რისკი ერთად შეაფასეთ და არა ცალ-ცალკე.",
+          "title": "კორელირებული წყვილები"
+        },
+        {
+          "body": "პიპი ფასის ცვლილების ერთეულია: წყვილების უმეტესობაში — მეოთხე ათწილადი ნიშანი, იენის წყვილებში — მეორე. პიპის ღირებულება პოზიციის ზომაზეა დამოკიდებული: EUR/USD-ის ერთ სტანდარტულ ლოტზე თითოეული პიპი 10 დოლარია.",
+          "title": "პიპი და პიპის ღირებულება"
+        },
+        {
+          "body": "მარჟა ის უზრუნველყოფაა, რომელიც გარიგების ღიად შესანარჩუნებლად იბლოკება. თუ მცურავი ზარალის გამო თავისუფალი სახსრები დასაშვებ დონეზე დაბლა ჩამოვა, გარიგებები ავტომატურად იხურება. ყოველთვის შეინარჩუნეთ საკმარისი თავისუფალი მარჟა.",
+          "title": "მარჟა და სტოპ-აუტი"
+        },
+        {
+          "body": "ზარალის შემდეგ მისი დაუყოვნებლივ ანაზღაურების სურვილი ძლიერია და, როგორც წესი, უფრო დიდ პოზიციასა და დაუგეგმავ შესვლას იწვევს. დააწესეთ ზარალის დღიური ლიმიტი და მისი მიღწევისას დახურეთ პლატფორმა. ბაზარი ხვალაც ღია იქნება.",
+          "title": "ვაჭრობა ზარალის ამოსაღებად"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "1 000 დოლარის 1% არის 10 დოლარი. პოზიციის ზომა შემდეგ ამ თანხისა და სტოპ-ლოსის მანძილის მიხედვით გამოითვლება.",
+          "options": [
+            "1 დოლარი",
+            "10 დოლარი",
+            "100 დოლარი"
+          ],
+          "q": "1 000 დოლარიან ანგარიშზე ერთ გარიგებაში ბალანსის 1%-ს აყენებთ რისკის ქვეშ. მაქსიმუმ რა ზარალს უშვებთ ამ გარიგებაში?"
+        },
+        {
+          "answer": 0,
+          "explain": "1 : 2-ის შემთხვევაში თეიქ-პროფიტი შესვლის ფასიდან ორჯერ უფრო შორსაა, ვიდრე სტოპ-ლოსი. ხარჯების გათვალისწინებამდე, ნულზე გასასვლელად დაახლოებით სამიდან ერთი მომგებიანი გარიგება საკმარისია.",
+          "options": [
+            "შესაძლო მოგება რისკის ქვეშ მყოფ თანხაზე ორჯერ მეტია",
+            "შესაძლო ზარალი მოგებაზე ორჯერ მეტია",
+            "ყოველი სამი გარიგებიდან ორი მომგებიანია"
+          ],
+          "q": "რას ნიშნავს რისკი/მოგების თანაფარდობა 1 : 2?"
+        },
+        {
+          "answer": 2,
+          "explain": "სპრედი ხარჯია, რომელსაც ყოველ გარიგებაზე იხდით. ის, როგორც წესი, ფართოვდება მნიშვნელოვანი სიახლეების დროს და დღიური როლოვერის მომენტში.",
+          "options": [
+            "დღის დიაპაზონი მაქსიმუმსა და მინიმუმს შორის",
+            "პროცენტი პოზიციის ღამით შენარჩუნებისთვის",
+            "სხვაობა ბიდ და ასქ ფასებს შორის"
+          ],
+          "q": "რა არის სპრედი?"
+        },
+        {
+          "answer": 0,
+          "explain": "სავალუტო წყვილების უმეტესობაში პიპი მეოთხე ათწილადი ნიშანია; იაპონური იენის წყვილებში — მეორე.",
+          "options": [
+            "0.0001",
+            "0.01",
+            "1.00"
+          ],
+          "q": "EURUSD-ში ერთი პიპი, როგორც წესი, ფასის რომელ ცვლილებას შეესაბამება?"
+        },
+        {
+          "answer": 1,
+          "explain": "ლევერიჯი ამცირებს პოზიციის გასახსნელად საჭირო მარჟას. მოგება და ზარალი ერთ პიპზე პოზიციის ზომაზეა დამოკიდებული და არა ლევერიჯზე.",
+          "options": [
+            "თითოეული პიპის ღირებულებას",
+            "საჭირო მარჟას",
+            "სპრედს"
+          ],
+          "q": "პოზიციის ერთი და იმავე ზომის პირობებში, რას ცვლის უფრო მაღალი ლევერიჯი?"
+        },
+        {
+          "answer": 2,
+          "explain": "ძირითადი წყვილების მოცულობის დიდი ნაწილი მაშინ ივაჭრება, როცა ლონდონი და ნიუ-იორკი ერთდროულად ღიაა; ამ საათებში სპრედები, როგორც წესი, უფრო ვიწროა.",
+          "options": [
+            "პარასკევის ბოლო საათებში",
+            "როცა მხოლოდ სიდნეის სესიაა ღია",
+            "ლონდონისა და ნიუ-იორკის სესიების გადაფარვისას"
+          ],
+          "q": "როდის არის ძირითადი სავალუტო წყვილების ლიკვიდურობა, როგორც წესი, ყველაზე მაღალი?"
+        },
+        {
+          "answer": 0,
+          "explain": "პოზიციის ზომა თავდაპირველი სტოპ-ლოსისთვის იყო გამოთვლილი. მისი გადაწევა ზარალს იმ თანხაზე მეტს ხდის, რომლის რისკის ქვეშ დაყენებაც გადაწყვიტეთ.",
+          "options": [
+            "შესაძლო ზარალი დაგეგმილს აჭარბებს",
+            "რისკი მცირდება",
+            "არაფერი იცვლება"
+          ],
+          "q": "ფასი თქვენს სტოპ-ლოსს უახლოვდება და თქვენ სტოპ-ლოსს უფრო შორს გადასწევთ. რა ემართება გარიგებას?"
+        },
+        {
+          "answer": 1,
+          "explain": "სვოპი დღიური როლოვერის დროს ირიცხება ან ჩამოიჭრება. კვირის ერთ დღეს, შაბათ-კვირის დასაფარად, როგორც წესი, სამი დღე ითვლება.",
+          "options": [
+            "საკომისიო გარიგების გახსნისთვის",
+            "ხარჯი ან ჩარიცხვა პოზიციის ღამით შენარჩუნებისთვის",
+            "ფასის გეპი შაბათ-კვირის შემდეგ"
+          ],
+          "q": "რა არის სვოპი?"
+        },
+        {
+          "answer": 2,
+          "explain": "მოცულობის გაზრდა ზარალის ასანაზღაურებლად (შურისძიებითი ვაჭრობა) ანგარიშის ღრმა ვარდნის ერთ-ერთი ყველაზე გავრცელებული მიზეზია. ზარალის დღიური ლიმიტი ამ გადაწყვეტილებას წინასწარ იღებს.",
+          "options": [
+            "მოცულობის გაორმაგება ზარალის დასაბრუნებლად",
+            "დაუყოვნებლივ სხვა ინსტრუმენტზე გადასვლა",
+            "ვაჭრობის შეწყვეტა დღეისთვის და გარიგებების გადახედვა"
+          ],
+          "q": "ზედიზედ სამი წამგებიანი გარიგების შემდეგ, რომელი ნაბიჯი შეესაბამება დისციპლინირებულ გეგმას?"
+        },
+        {
+          "answer": 1,
+          "explain": "ლიკვიდურობა მცირდება, სპრედები ფართოვდება და სლიპიჯის ალბათობა იზრდება. ბევრი ტრეიდერი გამოქვეყნების დასრულებას ელოდება.",
+          "options": [
+            "ბაზარი იხურება",
+            "სპრედები ფართოვდება და ფასი შეიძლება მკვეთრად შეიცვალოს",
+            "ლევერიჯი იზრდება"
+          ],
+          "q": "რა ხდება, როგორც წესი, მაღალი გავლენის ეკონომიკური მონაცემების გამოქვეყნებამდე და მის შემდეგ რამდენიმე წუთში?"
         }
       ]
     },
     "tr": {
+      "tools": {
+        "metaManagement": {
+          "desc": "MetaTrader 5’te otomatik risk yönetimi",
+          "title": "Meta Management",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "MetaGold’dan",
-          "title": "Meta Management: risk yönetimine özel bir araç",
+          "approvalNote": "Örnek — marka uyum incelemesi bekleniyor",
+          "approved": true,
           "body": "Risk yüzdesine göre pozisyon büyüklüğü belirleme, varlık (equity) bazlı sermaye yönetimi ve günlük rapor, doğrudan MetaTrader 5 içinde. Her işlemden önce riskinizi yönetin.",
           "cta": "Aracı inceleyin",
-          "url": "https://fxmetagold.com/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "MetaGold’dan",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "Örnek — marka uyum incelemesi bekleniyor"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "Meta Management: risk yönetimine özel bir araç",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "Her işlemden önce bakiyenizin ne kadarını riske atacağınıza karar verin ve bu oranı sabit tutun. Birçok yatırımcı bu oranı yüzde 1–2 ile sınırlar. Pozisyon büyüklüğü tahminle değil, bu orana ve zarar durdur mesafesine göre belirlenir.",
+          "title": "İşlem başına sabit risk"
+        },
+        {
+          "body": "Zarar durdur, analizinizin artık geçerli olmadığı seviyedir. Bu seviyeyi işlem zarardayken değil, işleme girmeden önce belirleyin. Zarar durdur seviyesini zarar yönünde uzaklaştırmak, küçük bir zararı büyük bir zarara dönüştürür.",
+          "title": "Girişten önce zarar durdur"
+        },
+        {
+          "body": "2 birim kazanmak için 1 birim riske atmak, 1’e 2 oran demektir. Bu oranla, işlemlerin yarısından azı olumlu sonuçlansa bile hesap dengede kalabilir. Oranı işleme girmeden önce hesaplayın.",
+          "title": "Risk/ödül oranı"
+        },
+        {
+          "body": "Spread, alış ve satış fiyatı arasındaki farktır; her işlem bu kadar zararla başlar. Haber açıklamaları sırasında ve sakin saatlerde genişler. Kısa vadeli işlemlerde spread, sonucun önemli bir bölümünü alır.",
+          "title": "Spread bir maliyettir"
+        },
+        {
+          "body": "Kaldıraç alım gücünü katlar; kârı da zararı da aynı ölçüde büyütür. Pozisyon küçük kaldığı sürece yüksek kaldıraç yüksek risk anlamına gelmez; tehlike kaldıraç oranından değil, büyük pozisyondan kaynaklanır.",
+          "title": "Kaldıraç iki yönlü çalışır"
+        },
+        {
+          "body": "Yüksek etkili açıklamaların öncesindeki ve sonrasındaki dakikalarda fiyat sıçrayabilir ve zarar durdur seviyesini boşlukla aşabilir. Her sabah ekonomik takvimi gözden geçirin ve karar verin: açıklamadan önce hacmi azaltmak mı, piyasa sakinleşene kadar beklemek mi?",
+          "title": "Haberler ve oynaklık"
+        },
+        {
+          "body": "İşlem hacminin büyük bölümü Londra–New York örtüşmesinde oluşur; hareketler daha güçlü, spreadler genellikle daha dardır. Sakin Asya saatlerinde piyasa çoğu zaman dar bir aralıkta kalır. Yönteminizi işlem yaptığınız saatlere göre uyarlayın.",
+          "title": "Seans örtüşmesi"
+        },
+        {
+          "body": "Kayıt tutulmadığında hatalar tekrarlanır. Giriş nedeninizi, hacmi, sonucu ve ruh halinizi yazın. Haftalık değerlendirme, zararların analizden mi yoksa plandan ayrılmaktan mı kaynaklandığını gösterir.",
+          "title": "İşlem günlüğü"
+        },
+        {
+          "body": "EUR/USD ve GBP/USD çoğu zaman birlikte hareket eder. Korelasyonlu çiftlerde aynı yönde açılan iki işlem, uygulamada iki kat riskli tek bir işlemdir. Açık işlemlerin riskini tek tek değil, hepsini birlikte ölçün.",
+          "title": "Korelasyonlu çiftler"
+        },
+        {
+          "body": "Pip, fiyat hareketinin birimidir: çoğu çiftte dördüncü, yenli çiftlerde ikinci ondalık basamaktır. Pip değeri pozisyon büyüklüğüne bağlıdır: bir standart lot EUR/USD işleminde her pip 10 dolardır.",
+          "title": "Pip ve pip değeri"
+        },
+        {
+          "body": "Teminat, bir işlemi açık tutmak için ayrılan güvencedir. Açık pozisyon zararı serbest varlığı izin verilen seviyenin altına düşürürse işlemler otomatik olarak kapatılır. Her zaman yeterli serbest teminat bulundurun.",
+          "title": "Teminat ve stop out"
+        },
+        {
+          "body": "Bir zarardan sonra onu hemen geri kazanma isteği güçlüdür; bu çoğunlukla daha büyük bir pozisyona ve plansız bir girişe yol açar. Günlük bir zarar limiti belirleyin ve bu limite ulaştığınızda platformu kapatın. Piyasa yarın da açık.",
+          "title": "İntikam işlemi"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "1.000 USD’nin %1’i 10 USD’dir. Pozisyon büyüklüğü daha sonra bu tutara ve zarar durdur mesafesine göre hesaplanır.",
+          "options": [
+            "1 USD",
+            "10 USD",
+            "100 USD"
+          ],
+          "q": "1.000 USD bakiyeli bir hesapta bir işlemde %1 riske giriyorsunuz. Bu işlemde kabul ettiğiniz en yüksek zarar nedir?"
+        },
+        {
+          "answer": 0,
+          "explain": "1’e 2 oranında hedef, girişe zarar durdur seviyesinin iki katı uzaklıktadır. Maliyetler hariç, başa baş kalmak için yaklaşık üç işlemden birinin kazançlı olması yeterlidir.",
+          "options": [
+            "Olası kâr, riske edilen tutarın iki katıdır",
+            "Olası zarar, kârın iki katıdır",
+            "Her üç işlemden ikisi kazanır"
+          ],
+          "q": "1’e 2 risk/ödül oranı ne anlama gelir?"
+        },
+        {
+          "answer": 2,
+          "explain": "Spread, her işlemde ödenen bir maliyettir. Genellikle önemli haberlerin çevresinde ve günlük devir (rollover) saatinde genişler.",
+          "options": [
+            "Günün en yüksek ve en düşük fiyatı arasındaki aralık",
+            "Pozisyonu gece boyunca taşımanın faizi",
+            "Satış (bid) ve alış (ask) fiyatı arasındaki fark"
+          ],
+          "q": "Spread nedir?"
+        },
+        {
+          "answer": 0,
+          "explain": "Çoğu döviz çiftinde pip, virgülden sonraki dördüncü basamaktır; Japon yeni içeren çiftlerde ise ikinci basamaktır.",
+          "options": [
+            "0,0001",
+            "0,01",
+            "1,00"
+          ],
+          "q": "EURUSD’de bir pip genellikle hangi fiyat değişimidir?"
+        },
+        {
+          "answer": 1,
+          "explain": "Kaldıraç, pozisyonu açmak için gereken teminatı düşürür. Pip başına kâr ve zarar kaldıraca değil, pozisyon büyüklüğüne bağlıdır.",
+          "options": [
+            "Her pipin değerini",
+            "Gerekli teminatı",
+            "Spreadi"
+          ],
+          "q": "Pozisyon büyüklüğü aynıyken daha yüksek kaldıraç neyi değiştirir?"
+        },
+        {
+          "answer": 2,
+          "explain": "Majör çiftlerdeki hacmin büyük bölümü, Londra ve New York aynı anda açıkken işlem görür; bu saatlerde spreadler genellikle daha dardır.",
+          "options": [
+            "Cuma gününün son saatlerinde",
+            "Yalnızca Sidney seansı açıkken",
+            "Londra–New York örtüşmesi sırasında"
+          ],
+          "q": "Majör döviz çiftlerinde likidite genellikle ne zaman en yüksektir?"
+        },
+        {
+          "answer": 0,
+          "explain": "Pozisyon büyüklüğü ilk zarar durdur seviyesine göre belirlenmişti. Seviyeyi uzaklaştırmak, zararı riske etmeye karar verdiğiniz tutardan daha büyük hale getirir.",
+          "options": [
+            "Olası zarar, planlanan tutarın üzerine çıkar",
+            "Risk küçülür",
+            "Hiçbir şey değişmez"
+          ],
+          "q": "Fiyat zarar durdur seviyenize yaklaşıyor ve siz bu seviyeyi daha uzağa taşıyorsunuz. İşlemde ne değişir?"
+        },
+        {
+          "answer": 1,
+          "explain": "Swap, günlük devir (rollover) saatinde hesaba yansıtılır veya hesaptan düşülür. Haftanın bir gününde, hafta sonunu karşılamak için genellikle üç gün sayılır.",
+          "options": [
+            "İşlem açma komisyonu",
+            "Pozisyonu gece boyunca taşımanın maliyeti veya getirisi",
+            "Hafta sonundan sonraki fiyat boşluğu"
+          ],
+          "q": "Swap nedir?"
+        },
+        {
+          "answer": 2,
+          "explain": "Zararı telafi etmek için hacmi artırmak (intikam işlemi), derin hesap düşüşlerinin en yaygın nedenlerinden biridir. Günlük zarar limiti bu kararı önceden verir.",
+          "options": [
+            "Zararları geri almak için hacmi iki katına çıkarmak",
+            "Hemen başka bir sembole geçmek",
+            "O gün için durmak ve işlemleri gözden geçirmek"
+          ],
+          "q": "Art arda üç zararlı işlemden sonra disiplinli bir plana hangi adım uyar?"
+        },
+        {
+          "answer": 1,
+          "explain": "Likidite azalır, spreadler genişler ve fiyat kayması (slippage) olasılığı artar. Birçok yatırımcı açıklamanın geçmesini bekler.",
+          "options": [
+            "Piyasa kapanır",
+            "Spreadler genişler ve fiyat sıçrayabilir",
+            "Kaldıraç yükselir"
+          ],
+          "q": "Yüksek etkili bir ekonomik açıklamanın çevresindeki dakikalarda genellikle ne olur?"
         }
       ]
     },
     "de": {
+      "tools": {
+        "metaManagement": {
+          "desc": "Automatisiertes Risikomanagement in MetaTrader 5",
+          "title": "Meta Management",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "Von MetaGold",
-          "title": "Meta Management: ein spezielles Tool für das Risikomanagement",
+          "approvalNote": "Beispiel – Prüfung durch Brand Compliance ausstehend",
+          "approved": true,
           "body": "Positionsgröße nach Risikoprozentsatz, Money-Management auf Basis der Equity und ein täglicher Bericht – direkt in MetaTrader 5. Steuern Sie Ihr Risiko vor jedem Trade.",
           "cta": "Tool kennenlernen",
-          "url": "https://fxmetagold.com/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "Von MetaGold",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "Beispiel – Prüfung durch Brand Compliance ausstehend"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "Meta Management: ein spezielles Tool für das Risikomanagement",
+          "url": "https://fxmetagold.com/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "Legen Sie vor jedem Trade fest, welchen Anteil Ihres Kontostands Sie riskieren, und halten Sie diesen Wert konstant. Viele Trader begrenzen ihn auf 1 bis 2 Prozent. Die Positionsgröße ergibt sich aus diesem Wert und dem Stop-Loss-Abstand, nicht aus einer Schätzung.",
+          "title": "Festes Risiko pro Trade"
+        },
+        {
+          "body": "Der Stop-Loss liegt dort, wo Ihre Analyse nicht mehr gültig ist. Legen Sie ihn vor dem Einstieg fest, nicht erst, wenn der Trade im Verlust liegt. Wer den Stop-Loss weiter in den Verlust verschiebt, macht aus einem kleinen Verlust einen großen.",
+          "title": "Stop-Loss vor dem Einstieg"
+        },
+        {
+          "body": "Wer 1 Einheit riskiert, um 2 zu gewinnen, handelt mit einem Verhältnis von 1 zu 2. Damit kann ein Konto auch dann stabil bleiben, wenn weniger als die Hälfte der Trades aufgeht. Berechnen Sie das Verhältnis vor dem Einstieg.",
+          "title": "Risiko-Rendite-Verhältnis"
+        },
+        {
+          "body": "Der Spread ist die Differenz zwischen Kauf- und Verkaufskurs; jeder Trade beginnt mit diesem Minus. Rund um Nachrichtenveröffentlichungen und in ruhigen Stunden weitet er sich aus. Im kurzfristigen Handel zehrt der Spread einen großen Teil des Ergebnisses auf.",
+          "title": "Der Spread ist ein Kostenfaktor"
+        },
+        {
+          "body": "Der Hebel vervielfacht die Kaufkraft – und Gewinne wie Verluste gleichermaßen. Ein hoher Hebel bedeutet kein hohes Risiko, solange die Position klein bleibt; die Gefahr geht von einer großen Position aus, nicht von der Höhe des Hebels.",
+          "title": "Der Hebel wirkt in beide Richtungen"
+        },
+        {
+          "body": "In den Minuten rund um Ereignisse mit hoher Auswirkung kann der Kurs springen und über einen Stop-Loss hinweggehen. Sehen Sie jeden Morgen den Wirtschaftskalender durch und entscheiden Sie: die Positionsgröße vor der Veröffentlichung verringern oder warten, bis sich der Markt beruhigt hat.",
+          "title": "Nachrichten und Volatilität"
+        },
+        {
+          "body": "Das meiste Handelsvolumen entsteht in der Überschneidung London–New York; die Bewegungen sind stärker und die Spreads meist enger. In den ruhigen asiatischen Stunden bleibt der Markt oft in einer engen Spanne. Stimmen Sie Ihre Methode auf die Stunden ab, in denen Sie handeln.",
+          "title": "Überschneidung der Sessions"
+        },
+        {
+          "body": "Ohne Aufzeichnungen wiederholen sich Fehler. Notieren Sie den Grund für den Einstieg, die Positionsgröße, das Ergebnis und Ihre Verfassung. Ein Wochenrückblick zeigt, ob Verluste aus der Analyse stammen oder aus Abweichungen vom Plan.",
+          "title": "Das Trading-Journal"
+        },
+        {
+          "body": "EUR/USD und GBP/USD bewegen sich oft gemeinsam. Zwei Trades in dieselbe Richtung auf korrelierten Paaren sind in der Praxis ein Trade mit doppeltem Risiko. Bewerten Sie das Risiko aller offenen Trades zusammen, nicht einzeln.",
+          "title": "Korrelierte Währungspaare"
+        },
+        {
+          "body": "Ein Pip ist die Einheit der Kursbewegung: bei den meisten Paaren die vierte Nachkommastelle, bei Yen-Paaren die zweite. Der Wert eines Pips hängt von der Positionsgröße ab: Bei einem Standard-Lot EUR/USD entspricht jeder Pip 10 US-Dollar.",
+          "title": "Pips und Pip-Wert"
+        },
+        {
+          "body": "Die Margin ist die Sicherheitsleistung, die hinterlegt wird, um einen Trade offen zu halten. Drückt der schwebende Verlust das freie Eigenkapital unter das zulässige Niveau, werden Trades automatisch geschlossen. Halten Sie stets genügend freie Margin vor.",
+          "title": "Margin und Stop-out"
+        },
+        {
+          "body": "Nach einem Verlust ist der Drang groß, ihn sofort wieder hereinzuholen; meist führt das zu einer größeren Position und einem ungeplanten Einstieg. Legen Sie ein tägliches Verlustlimit fest und schließen Sie die Plattform, sobald Sie es erreichen. Der Markt ist auch morgen geöffnet.",
+          "title": "Revenge-Trading"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "1 % von 1.000 $ sind 10 $. Die Positionsgröße ergibt sich dann aus diesem Betrag und dem Stop-Loss-Abstand.",
+          "options": [
+            "1 $",
+            "10 $",
+            "100 $"
+          ],
+          "q": "Sie riskieren bei einem Trade 1 % eines Kontos von 1.000 $. Welchen Verlust nehmen Sie dabei höchstens in Kauf?"
+        },
+        {
+          "answer": 0,
+          "explain": "Bei 1 zu 2 liegt der Take-Profit doppelt so weit vom Einstiegskurs entfernt wie der Stop-Loss. Vor Kosten genügt etwa ein Gewinntrade von dreien, um ohne Verlust abzuschließen.",
+          "options": [
+            "Der mögliche Gewinn ist doppelt so hoch wie der riskierte Betrag",
+            "Der mögliche Verlust ist doppelt so hoch wie der Gewinn",
+            "Zwei von drei Trades sind Gewinner"
+          ],
+          "q": "Was bedeutet ein Risiko-Rendite-Verhältnis von 1 zu 2?"
+        },
+        {
+          "answer": 2,
+          "explain": "Der Spread ist ein Kostenfaktor, der bei jedem Trade anfällt. Rund um wichtige Nachrichten und beim täglichen Rollover weitet er sich meist aus.",
+          "options": [
+            "Die Tagesspanne zwischen Hoch und Tief",
+            "Die Zinsen für das Halten einer Position über Nacht",
+            "Die Differenz zwischen Geldkurs (Bid) und Briefkurs (Ask)"
+          ],
+          "q": "Was ist der Spread?"
+        },
+        {
+          "answer": 0,
+          "explain": "Bei den meisten Währungspaaren ist ein Pip die vierte Nachkommastelle; bei Paaren mit dem japanischen Yen ist es die zweite.",
+          "options": [
+            "0,0001",
+            "0,01",
+            "1,00"
+          ],
+          "q": "Welcher Kursänderung entspricht bei EURUSD in der Regel ein Pip?"
+        },
+        {
+          "answer": 1,
+          "explain": "Der Hebel senkt die Margin, die zum Eröffnen der Position nötig ist. Gewinn und Verlust pro Pip hängen von der Positionsgröße ab, nicht vom Hebel.",
+          "options": [
+            "Den Wert jedes Pips",
+            "Die erforderliche Margin",
+            "Den Spread"
+          ],
+          "q": "Was ändert ein höherer Hebel bei gleicher Positionsgröße?"
+        },
+        {
+          "answer": 2,
+          "explain": "Der größte Teil des Volumens in den Hauptwährungspaaren wird gehandelt, solange London und New York gleichzeitig geöffnet sind; die Spreads sind in diesen Stunden meist enger.",
+          "options": [
+            "In den letzten Stunden am Freitag",
+            "Wenn nur die Session Sydney geöffnet ist",
+            "Während der Überschneidung London–New York"
+          ],
+          "q": "Wann ist die Liquidität in den Hauptwährungspaaren in der Regel am höchsten?"
+        },
+        {
+          "answer": 0,
+          "explain": "Die Positionsgröße wurde für den ursprünglichen Stop-Loss berechnet. Wird er weiter weg verschoben, fällt der Verlust größer aus als der Betrag, den Sie riskieren wollten.",
+          "options": [
+            "Der mögliche Verlust wird größer als geplant",
+            "Das Risiko wird kleiner",
+            "Es ändert sich nichts"
+          ],
+          "q": "Der Kurs nähert sich Ihrem Stop-Loss, und Sie verschieben den Stop-Loss weiter weg. Was bedeutet das für den Trade?"
+        },
+        {
+          "answer": 1,
+          "explain": "Ein Swap wird beim täglichen Rollover belastet oder gutgeschrieben. An einem Tag der Woche werden in der Regel drei Tage berechnet, um das Wochenende abzudecken.",
+          "options": [
+            "Eine Kommission für das Eröffnen eines Trades",
+            "Kosten oder Gutschrift für das Halten einer Position über Nacht",
+            "Die Kurslücke nach dem Wochenende"
+          ],
+          "q": "Was ist ein Swap?"
+        },
+        {
+          "answer": 2,
+          "explain": "Das Volumen zu erhöhen, um Verluste aufzuholen (Revenge-Trading), gehört zu den häufigsten Ursachen tiefer Drawdowns. Ein tägliches Verlustlimit trifft diese Entscheidung im Voraus.",
+          "options": [
+            "Das Volumen verdoppeln, um die Verluste zurückzuholen",
+            "Sofort zu einem anderen Symbol wechseln",
+            "Für heute aufhören und die Trades auswerten"
+          ],
+          "q": "Welcher Schritt passt nach drei Verlusttrades in Folge zu einem disziplinierten Plan?"
+        },
+        {
+          "answer": 1,
+          "explain": "Die Liquidität nimmt ab, die Spreads weiten sich aus, und Slippage wird wahrscheinlicher. Viele Trader warten, bis die Veröffentlichung vorüber ist.",
+          "options": [
+            "Der Markt schließt",
+            "Die Spreads weiten sich aus, und der Kurs kann springen",
+            "Der Hebel steigt"
+          ],
+          "q": "Was geschieht in der Regel in den Minuten rund um eine Wirtschaftsveröffentlichung mit hoher Auswirkung?"
         }
       ]
     },
     "hi": {
+      "tools": {
+        "metaManagement": {
+          "desc": "MetaTrader 5 में ऑटोमेटेड रिस्क मैनेजमेंट",
+          "title": "Meta Management",
+          "url": "https://fxmetagold.com/hi/expert/money-management"
+        }
+      },
       "promos": [
         {
-          "id": "meta-management-intro",
-          "label": "MetaGold की ओर से",
-          "title": "Meta Management: रिस्क मैनेजमेंट के लिए समर्पित टूल",
+          "approvalNote": "नमूना — ब्रांड कंप्लायंस समीक्षा की प्रतीक्षा में",
+          "approved": true,
           "body": "रिस्क प्रतिशत के आधार पर पोजीशन साइज तय करना, इक्विटी पर आधारित मनी मैनेजमेंट और दैनिक रिपोर्ट, सीधे MetaTrader 5 के अंदर। हर ट्रेड से पहले अपना रिस्क मैनेज करें।",
           "cta": "टूल के बारे में जानें",
-          "url": "https://fxmetagold.com/hi/expert/money-management",
-          "startsAt": "2026-09-01T00:00:00Z",
           "endsAt": "2026-12-31T23:59:59Z",
+          "id": "meta-management-intro",
+          "label": "MetaGold की ओर से",
           "priority": 1,
-          "approved": true,
-          "approvalNote": "नमूना — ब्रांड कंप्लायंस समीक्षा की प्रतीक्षा में"
+          "startsAt": "2026-09-01T00:00:00Z",
+          "title": "Meta Management: रिस्क मैनेजमेंट के लिए समर्पित टूल",
+          "url": "https://fxmetagold.com/hi/expert/money-management"
+        }
+      ],
+      "lessons": [
+        {
+          "body": "हर ट्रेड से पहले तय करें कि आप अपने बैलेंस का कितना हिस्सा रिस्क पर लगाएंगे, और इस संख्या को स्थिर रखें। कई ट्रेडर इसे 1 से 2 प्रतिशत तक सीमित रखते हैं। पोजीशन साइज इसी संख्या और स्टॉप लॉस की दूरी से निकलता है, अंदाजे से नहीं।",
+          "title": "हर ट्रेड में तय रिस्क"
+        },
+        {
+          "body": "स्टॉप लॉस वह स्तर है जहां आपका विश्लेषण मान्य नहीं रहता। इसे एंट्री से पहले तय करें, ट्रेड के नुकसान में जाने के बाद नहीं। स्टॉप लॉस को नुकसान की दिशा में और दूर खिसकाने से छोटा नुकसान बड़ा बन जाता है।",
+          "title": "एंट्री से पहले स्टॉप लॉस"
+        },
+        {
+          "body": "2 इकाई पाने के लिए 1 इकाई का रिस्क लेना 1:2 का अनुपात है। इस अनुपात के साथ अकाउंट तब भी स्थिर रह सकता है जब आधे से कम ट्रेड सही निकलें। एंट्री से पहले यह अनुपात निकाल लें।",
+          "title": "रिस्क/रिवॉर्ड अनुपात"
+        },
+        {
+          "body": "स्प्रेड खरीद और बिक्री की कीमत का अंतर है, और हर ट्रेड इसी नुकसान से शुरू होता है। खबरें जारी होने के आसपास और शांत घंटों में यह बढ़ जाता है। छोटी अवधि की ट्रेडिंग में स्प्रेड नतीजे का बड़ा हिस्सा ले लेता है।",
+          "title": "स्प्रेड एक लागत है"
+        },
+        {
+          "body": "लीवरेज खरीदने की क्षमता को कई गुना करता है, और मुनाफे व नुकसान को भी उतना ही बढ़ाता है। अगर पोजीशन छोटी रहे तो ज्यादा लीवरेज का मतलब ज्यादा रिस्क नहीं है; खतरा बड़ी पोजीशन से आता है, लीवरेज की संख्या से नहीं।",
+          "title": "लीवरेज दोनों तरफ काम करता है"
+        },
+        {
+          "body": "उच्च-प्रभाव इवेंट के आसपास के मिनटों में कीमत उछल सकती है और गैप के साथ स्टॉप लॉस के पार जा सकती है। हर सुबह आर्थिक कैलेंडर देखें और तय करें: इवेंट से पहले साइज घटाएं, या बाजार के शांत होने तक इंतजार करें।",
+          "title": "खबरें और उतार-चढ़ाव"
+        },
+        {
+          "body": "सबसे ज्यादा ट्रेडिंग वॉल्यूम लंदन–न्यूयॉर्क ओवरलैप में बनता है; चाल ज्यादा मजबूत होती है और स्प्रेड आम तौर पर कम रहता है। एशिया के शांत घंटों में बाजार अक्सर सीमित रेंज में रहता है। अपना तरीका उन घंटों के अनुसार चुनें जिनमें आप ट्रेड करते हैं।",
+          "title": "सेशन ओवरलैप"
+        },
+        {
+          "body": "रिकॉर्ड के बिना गलतियां दोहराई जाती हैं। एंट्री का कारण, साइज, नतीजा और अपनी मनःस्थिति लिखें। साप्ताहिक समीक्षा दिखाती है कि नुकसान विश्लेषण से आ रहे हैं या प्लान से हटने से।",
+          "title": "ट्रेडिंग जर्नल"
+        },
+        {
+          "body": "EUR/USD और GBP/USD अक्सर साथ-साथ चलते हैं। कोरिलेटेड पेयर पर एक ही दिशा के दो ट्रेड असल में दोगुने रिस्क वाला एक ही ट्रेड हैं। सभी खुले ट्रेड का रिस्क एक साथ आंकें, अलग-अलग नहीं।",
+          "title": "कोरिलेटेड पेयर"
+        },
+        {
+          "body": "पिप कीमत के बदलाव की इकाई है: ज्यादातर पेयर में दशमलव का चौथा अंक और येन वाले पेयर में दूसरा। पिप की वैल्यू पोजीशन साइज पर निर्भर करती है: EUR/USD के एक स्टैंडर्ड लॉट पर हर पिप 10 डॉलर का होता है।",
+          "title": "पिप और पिप वैल्यू"
+        },
+        {
+          "body": "मार्जिन वह जमानत राशि है जो ट्रेड को खुला रखने के लिए रोकी जाती है। अगर फ्लोटिंग नुकसान से फ्री इक्विटी अनुमत स्तर से नीचे चली जाए, तो ट्रेड अपने-आप बंद कर दिए जाते हैं। हमेशा पर्याप्त फ्री मार्जिन रखें।",
+          "title": "मार्जिन और स्टॉप-आउट"
+        },
+        {
+          "body": "नुकसान के बाद उसे तुरंत वापस पाने की इच्छा तेज होती है, और इसका नतीजा अक्सर बड़ी पोजीशन और बिना प्लान की एंट्री होता है। दैनिक नुकसान सीमा तय करें और उस तक पहुंचने पर प्लेटफॉर्म बंद कर दें। बाजार कल भी खुला रहेगा।",
+          "title": "रिवेंज ट्रेडिंग"
+        }
+      ],
+      "quiz": [
+        {
+          "answer": 1,
+          "explain": "$1,000 का 1% $10 होता है। इसके बाद पोजीशन साइज इसी राशि और स्टॉप लॉस की दूरी से निकाला जाता है।",
+          "options": [
+            "$1",
+            "$10",
+            "$100"
+          ],
+          "q": "आप $1,000 के अकाउंट पर एक ट्रेड में 1% रिस्क लेते हैं। इस ट्रेड में आप अधिकतम कितना नुकसान स्वीकार करते हैं?"
+        },
+        {
+          "answer": 0,
+          "explain": "1:2 पर टेक प्रॉफिट एंट्री से स्टॉप लॉस की तुलना में दोगुनी दूरी पर होता है। खर्चों से पहले, बराबरी पर रहने के लिए लगभग तीन में से एक मुनाफे वाला ट्रेड काफी है।",
+          "options": [
+            "संभावित मुनाफा रिस्क की राशि का दोगुना है",
+            "संभावित नुकसान मुनाफे का दोगुना है",
+            "हर तीन में से दो ट्रेड मुनाफे में रहते हैं"
+          ],
+          "q": "1:2 के रिस्क/रिवॉर्ड अनुपात का क्या मतलब है?"
+        },
+        {
+          "answer": 2,
+          "explain": "स्प्रेड एक लागत है जो हर ट्रेड पर चुकाई जाती है। बड़ी खबरों के आसपास और दैनिक रोलओवर के समय यह आम तौर पर बढ़ जाता है।",
+          "options": [
+            "दिन के अधिकतम और न्यूनतम के बीच की रेंज",
+            "पोजीशन को रात भर रखने का ब्याज",
+            "बिड और आस्क कीमत के बीच का अंतर"
+          ],
+          "q": "स्प्रेड क्या है?"
+        },
+        {
+          "answer": 0,
+          "explain": "ज्यादातर करेंसी पेयर में पिप दशमलव का चौथा स्थान होता है; जापानी येन वाले पेयर में यह दूसरा स्थान होता है।",
+          "options": [
+            "0.0001",
+            "0.01",
+            "1.00"
+          ],
+          "q": "EURUSD में एक पिप आम तौर पर कीमत का कितना बदलाव होता है?"
+        },
+        {
+          "answer": 1,
+          "explain": "लीवरेज पोजीशन खोलने के लिए जरूरी मार्जिन को घटाता है। प्रति पिप मुनाफा और नुकसान पोजीशन साइज पर निर्भर करता है, लीवरेज पर नहीं।",
+          "options": [
+            "हर पिप की वैल्यू",
+            "आवश्यक मार्जिन",
+            "स्प्रेड"
+          ],
+          "q": "पोजीशन साइज वही रहने पर, ज्यादा लीवरेज से क्या बदलता है?"
+        },
+        {
+          "answer": 2,
+          "explain": "प्रमुख पेयर का ज्यादातर वॉल्यूम तब ट्रेड होता है जब लंदन और न्यूयॉर्क दोनों खुले होते हैं; इन घंटों में स्प्रेड आम तौर पर कम रहता है।",
+          "options": [
+            "शुक्रवार के आखिरी घंटों में",
+            "जब केवल सिडनी सेशन खुला हो",
+            "लंदन–न्यूयॉर्क ओवरलैप के दौरान"
+          ],
+          "q": "प्रमुख करेंसी पेयर में लिक्विडिटी आम तौर पर कब सबसे ज्यादा होती है?"
+        },
+        {
+          "answer": 0,
+          "explain": "पोजीशन साइज मूल स्टॉप लॉस के हिसाब से तय किया गया था। उसे दूर खिसकाने से नुकसान उस राशि से ज्यादा हो जाता है जितना रिस्क लेने का आपने फैसला किया था।",
+          "options": [
+            "संभावित नुकसान प्लान से ज्यादा हो जाता है",
+            "रिस्क कम हो जाता है",
+            "कुछ नहीं बदलता"
+          ],
+          "q": "कीमत आपके स्टॉप लॉस के करीब आ रही है और आप स्टॉप लॉस को और दूर खिसका देते हैं। ट्रेड पर क्या असर पड़ता है?"
+        },
+        {
+          "answer": 1,
+          "explain": "स्वैप दैनिक रोलओवर पर लिया या दिया जाता है। सप्ताह के एक दिन, वीकेंड को शामिल करने के लिए आम तौर पर तीन दिन गिने जाते हैं।",
+          "options": [
+            "ट्रेड खोलने का कमीशन",
+            "पोजीशन को रात भर रखने की लागत या क्रेडिट",
+            "वीकेंड के बाद का प्राइस गैप"
+          ],
+          "q": "स्वैप क्या है?"
+        },
+        {
+          "answer": 2,
+          "explain": "नुकसान की भरपाई के लिए साइज बढ़ाना (रिवेंज ट्रेडिंग) गहरे ड्रॉडाउन के सबसे आम कारणों में से एक है। दैनिक नुकसान सीमा यह फैसला पहले से तय कर देती है।",
+          "options": [
+            "नुकसान की भरपाई के लिए साइज दोगुना करना",
+            "तुरंत किसी दूसरे सिंबल पर चले जाना",
+            "आज के लिए रुकना और ट्रेड की समीक्षा करना"
+          ],
+          "q": "लगातार तीन नुकसान वाले ट्रेड के बाद, अनुशासित प्लान के अनुसार कौन-सा कदम सही है?"
+        },
+        {
+          "answer": 1,
+          "explain": "लिक्विडिटी घट जाती है, स्प्रेड बढ़ जाता है और स्लिपेज की संभावना बढ़ जाती है। कई ट्रेडर इवेंट गुजर जाने तक इंतजार करते हैं।",
+          "options": [
+            "बाजार बंद हो जाता है",
+            "स्प्रेड बढ़ जाता है और कीमत उछल सकती है",
+            "लीवरेज बढ़ जाता है"
+          ],
+          "q": "किसी उच्च-प्रभाव आर्थिक इवेंट के आसपास के मिनटों में आम तौर पर क्या होता है?"
         }
       ]
     }
   },
-  "signature": "hQ2sjx229h8_RPT6a6Lnca0tdYpy6UsqG_4Lq_1p3_s0ydQ-HahxWtrmAXLAuoVZoyQvlPo4bzyR62YAvgyqVA"
+  "signature": "QfjMrP69jsKZ_Coa7xPNXXIK_dM06PSjog5THjJuXM5rOYwGyPAU-R1cvJM0cplYQ4sa59Se3RhthL9EPChk1w"
 }
