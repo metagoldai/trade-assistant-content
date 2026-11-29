@@ -1,7 +1,7 @@
 {
   "schema": "ta.remote.v2",
-  "version": 2,
-  "publishedAt": "2026-11-29T11:40:45.414Z",
+  "version": 3,
+  "publishedAt": "2026-11-29T11:56:56.140Z",
   "utm": {
     "medium": "extension",
     "source": "trade_assistant"
@@ -75,7 +75,7 @@
           "label": "پیشنهاد متاگلد",
           "priority": 1,
           "startsAt": "2026-09-01T00:00:00Z",
-          "title": "متا منیجمنت؛ ابزار اختصاصی مدیریت ریسک تست علیخانی",
+          "title": "متا منیجمنت؛ ابزار اختصاصی مدیریت ریسک تست مارکتینگ",
           "url": "https://fxmetagold.com/fa/expert/money-management"
         }
       ],
@@ -1289,5 +1289,5 @@
       ]
     }
   },
-  "signature": "QfjMrP69jsKZ_Coa7xPNXXIK_dM06PSjog5THjJuXM5rOYwGyPAU-R1cvJM0cplYQ4sa59Se3RhthL9EPChk1w"
+  "signature": "iuZKjeeeM16Hkias4GpkdU7XJeAt4iQ5ntkJrbVK8vJmpFa6gabSr9buOaGAc7Ev2i8dmgYS7H_oT-DtcE1JZg"
 }
